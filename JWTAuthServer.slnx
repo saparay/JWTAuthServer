@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="JWTAuthServer/JWTAuthServer.csproj" />
+  <Project Path="ResourceClient/ResourceClient.csproj" Id="30b49b01-acfb-4946-a238-10f8d10465c6" />
+  <Project Path="ResourceServer/ResourceServer.csproj" Id="62956a17-8956-4f08-8ceb-adbce908ad6d" />
+</Solution>
